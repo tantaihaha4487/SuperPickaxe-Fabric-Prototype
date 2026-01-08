@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "superpickaxe-fabric-prototype",
+  "version": "${version}",
+  "name": "SuperPickaxe-Fabric-Prototype",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/superpickaxe-fabric-prototype/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.thanachot.superpickaxeFabricPrototype.client.SuperpickaxeFabricPrototypeDataGenerator"
+    ],
+    "client": [
+      "net.thanachot.superpickaxeFabricPrototype.client.SuperpickaxeFabricPrototypeClient"
+    ],
+    "main": [
+      "net.thanachot.superpickaxeFabricPrototype.SuperpickaxeFabricPrototype"
+    ]
+  },
+  "mixins": [
+    "superpickaxe-fabric-prototype.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
