@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "superpickaxe-fabric-prototype:item/super_netherite_pickaxe"
+  }
+}
